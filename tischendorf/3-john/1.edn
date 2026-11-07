@@ -1,0 +1,263 @@
+{:lang :hil,
+ :book :3-john,
+ :chapter 1,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "fc2c999d059793d6924d7a256e8074a04002e7043da695cf6fdb73cefdf1be5b"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὁ" "ang"]
+   ["πρεσβύτερος" "kagulangan"]
+   ["Γαΐῳ" "kay Gayo"]
+   ["τῷ" "sa"]
+   ["ἀγαπητῷ," "palangga"]
+   ["ὃν" "nga"]
+   ["ἐγὼ" "ako"]
+   ["ἀγαπῶ" "ginahigugma"]
+   ["ἐν" "sa"]
+   ["ἀληθείᾳ." "kamatuoran"]],
+  2
+  [["Ἀγαπητέ," "Pininalangga"]
+   ["περὶ" "tungod sa"]
+   ["πάντων" "tanan"]
+   ["εὔχομαί" "nagapangamuyo"]
+   ["σε" "ikaw"]
+   ["εὐοδοῦσθαι" "magamalinakton"]
+   ["καὶ" "kag"]
+   ["ὑγιαίνειν," "magpabilin himsog"]
+   ["καθὼς" "suno"]
+   ["εὐοδοῦταί" "nagamalinakton"]
+   ["σου" "imo"]
+   ["ἡ" "sang"]
+   ["ψυχή." "kalag"]],
+  3
+  [["ἐχάρην" "nalipay"]
+   ["λίαν" "gid"]
+   ["ἐρχομένων" "mga nagakari"]
+   ["ἀδελφῶν" "mga utod"]
+   ["καὶ" "kag"]
+   ["μαρτυρούντων" "mga nagasaksi"]
+   ["σου" "imo"]
+   ["τῇ" "sa"]
+   ["ἀληθείᾳ," "kamatuoran"]
+   ["καθὼς" "suno"]
+   ["σὺ" "ikaw"]
+   ["ἐν" "sa"]
+   ["ἀληθείᾳ" "kamatuoran"]
+   ["περιπατεῖς." "nagalakat"]],
+  4
+  [["μειζοτέραν" "labaw pa"]
+   ["τούτων" "sini"]
+   ["οὐκ" "indi"]
+   ["ἔχω" "may"]
+   ["χαράν," "kalipay"]
+   ["ἵνα" "agod"]
+   ["ἀκούω" "makabati"]
+   ["τὰ" "ang"]
+   ["ἐμὰ" "akon"]
+   ["τέκνα" "mga anak"]
+   ["ἐν" "sa"]
+   ["τῇ" "kamatuoran"]
+   ["ἀληθείᾳ" "nga"]
+   ["περιπατοῦντα." "nagalakat"]],
+  5
+  [["ἀγαπητέ," "Pininalangga"]
+   ["πιστὸν" "matinud-anon"]
+   ["ποιεῖς" "ginahimo"]
+   ["ὃ" "nga"]
+   ["ἐὰν" "kon"]
+   ["ἐργάσῃ" "himoon"]
+   ["εἰς" "sa"]
+   ["τοὺς" "ang"]
+   ["ἀδελφοὺς" "mga utod"]
+   ["καὶ" "kag"]
+   ["τοῦτο" "ina"]
+   ["ξένους," "mga dayo"]],
+  6
+  [["οἳ" "nga"]
+   ["ἐμαρτύρησάν" "nagsaksi"]
+   ["σου" "imo"]
+   ["τῇ" "sa"]
+   ["ἀγάπῃ" "gugma"]
+   ["ἐνώπιον" "atubang"]
+   ["ἐκκλησίας," "simbahan"]
+   ["οὓς" "nga"]
+   ["καλῶς" "maayo"]
+   ["ποιήσεις" "himoon"]
+   ["προπέμψας" "nagpadala"]
+   ["ἀξίως" "angay"]
+   ["τοῦ" "sang"]
+   ["θεοῦ·" "Dios"]],
+  7
+  [["ὑπὲρ" "para"]
+   ["γὰρ" "kay"]
+   ["τοῦ" "sang"]
+   ["ὀνόματος" "Ngalan"]
+   ["ἐξῆλθαν" "nagguwa"]
+   ["μηδὲν" "bisan wala"]
+   ["λαμβάνοντες" "nagadawat"]
+   ["ἀπὸ" "halin sa"]
+   ["τῶν" "sang"]
+   ["ἐθνικῶν." "mga Gentil"]],
+  8
+  [["ἡμεῖς" "Kami"]
+   ["οὖν" "gani"]
+   ["ὀφείλομεν" "dapat"]
+   ["ὑπολαμβάνειν" "pagbaton"]
+   ["τοὺς" "ang"]
+   ["τοιούτους," "mga pareho sini"]
+   ["ἵνα" "agod"]
+   ["συνεργοὶ" "mga kaupod"]
+   ["γινώμεθα" "magakabuhi"]
+   ["τῇ" "sa"]
+   ["ἀληθείᾳ." "kamatuoran"]],
+  9
+  [["ἔγραψά" "nagsulat"]
+   ["τι" "bisan ano"]
+   ["τῇ" "sa"]
+   ["ἐκκλησίᾳ·" "simbahan"]
+   ["ἀλλ'" "apang"]
+   ["ὁ" "ang"]
+   ["φιλοπρωτεύων" "nagapanguna"]
+   ["αὐτῶν" "ila"]
+   ["Διοτρέφης" "Diotrepes"]
+   ["οὐκ" "indi"]
+   ["ἐπιδέχεται" "ginadawat"]
+   ["ἡμᾶς." "kami"]],
+  10
+  [["διὰ" "tungod"]
+   ["τοῦτο," "ina"]
+   ["ἐὰν" "kon"]
+   ["ἔλθω," "magakaabut"]
+   ["ὑπομνήσω" "ipahinumdom"]
+   ["αὐτοῦ" "niya"]
+   ["τὰ" "ang"]
+   ["ἔργα" "mga buhat"]
+   ["ἃ" "nga"]
+   ["ποιεῖ," "ginahimo"]
+   ["λόγοις" "mga pulong"]
+   ["πονηροῖς" "malaot"]
+   ["φλυαρῶν" "nagapanghambal sing kalain"]
+   ["ἡμᾶς·" "kami"]
+   ["καὶ" "kag"]
+   ["μὴ" "indi"]
+   ["ἀρκούμενος" "nagakontento"]
+   ["ἐπὶ" "sa"]
+   ["τούτοις" "sini"]
+   ["οὔτε" "ni"]
+   ["αὐτὸς" "siya"]
+   ["ἐπιδέχεται" "ginadawat"]
+   ["τοὺς" "ang"]
+   ["ἀδελφοὺς" "mga utod"]
+   ["καὶ" "kag"]
+   ["τοὺς" "ang"]
+   ["βουλομένους" "gusto"]
+   ["κωλύει" "ginapugngan"]
+   ["καὶ" "kag"]
+   ["τῆς" "sang"]
+   ["ἐκκλησίας" "simbahan"]
+   ["ἐκβάλλει." "ginpapaguwa"]],
+  11
+  [["Ἀγαπητέ," "Pinadunggan"]
+   ["μὴ" "indi"]
+   ["μιμοῦ" "magpangginhawa"]
+   ["τὸ" "ang"]
+   ["κακὸν" "kagubtan"]
+   ["ἀλλὰ" "kundi"]
+   ["τὸ" "ang"]
+   ["ἀγαθόν." "maayo"]
+   ["ὁ" "ang"]
+   ["ἀγαθοποιῶν" "nagahimo sang maayo"]
+   ["ἐκ" "halin"]
+   ["τοῦ" "sa"]
+   ["θεοῦ" "Dios"]
+   ["ἐστιν·" "nga ara"]
+   ["ὁ" "ang"]
+   ["κακοποιῶν" "nagahimo sang kagubtan"]
+   ["οὐχ" "wala"]
+   ["ἑώρακεν" "nakita"]
+   ["τὸν" "ang"]
+   ["θεόν." "Dios"]],
+  12
+  [["Δημητρίῳ" "kay Demetrio"]
+   ["μεμαρτύρηται" "ginpamatuod"]
+   ["ὑπὸ" "sang"]
+   ["πάντων" "tanang"]
+   ["καὶ" "kag"]
+   ["ὑπὸ" "sang"]
+   ["αὐτῆς" "iya"]
+   ["τῆς" "anga"]
+   ["ἀληθείας·" "kamatuoran"]
+   ["καὶ" "kag"]
+   ["ἡμεῖς" "kami"]
+   ["δὲ" "nga"]
+   ["μαρτυροῦμεν," "nagapamatuod"]
+   ["καὶ" "kag"]
+   ["οἶδας" "nasayod"]
+   ["ὅτι" "nga"]
+   ["ἡ" "ang"]
+   ["μαρτυρία" "pamatuod"]
+   ["ἡμῶν" "namon"]
+   ["ἀληθής" "matuod"]
+   ["ἐστιν." "nga amo"]],
+  13
+  [["Πολλὰ" "Damo"]
+   ["εἶχον" "may"]
+   ["γράψαι" "isulat"]
+   ["σοι," "imo"]
+   ["ἀλλ'" "kundi"]
+   ["οὐ" "indi"]
+   ["θέλω" "akon gusto"]
+   ["διὰ" "tungod"]
+   ["μέλανος" "tinta"]
+   ["καὶ" "kag"]
+   ["καλάμου" "pluma"]
+   ["σοι" "imo"]
+   ["γράφειν·" "pagsulat"]],
+  14
+  [["ἐλπίζω" "Nagalahom"]
+   ["δὲ" "nga"]
+   ["εὐθέως" "dayon"]
+   ["σε" "ikaw"]
+   ["ἰδεῖν," "makita"]
+   ["καὶ" "kag"]
+   ["στόμα" "baba"]
+   ["πρὸς" "sa"]
+   ["στόμα" "baba"]
+   ["λαλήσομεν." "magahambal kita"]],
+  15
+  [["εἰρήνη" "Kalinong"]
+   ["σοι." "imo"]
+   ["ἀσπάζονταί" "nagapangumusta"]
+   ["σε" "ikaw"]
+   ["οἱ" "ang"]
+   ["φίλοι." "mga abay"]
+   ["ἀσπάζου" "pangumusta"]
+   ["τοὺς" "ang"]
+   ["φίλους" "mga abay"]
+   ["κατ'" "suno sa"]
+   ["ὄνομα." "ngalan"]]}}

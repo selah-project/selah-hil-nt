@@ -1,0 +1,363 @@
+{:lang :hil,
+ :book :romans,
+ :chapter 12,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "1943759840a3e46c31c41a3bb84cc11618092ec5d4f644250fb514acddb8380a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Παρακαλῶ" "ginapakilagyo ako"]
+   ["οὖν" "busa"]
+   ["ὑμᾶς," "kamo"]
+   ["ἀδελφοί," "mga utod"]
+   ["διὰ" "tungod sa"]
+   ["τῶν" "ang"]
+   ["οἰκτιρμῶν" "mga kaluoy"]
+   ["τοῦ" "sang"]
+   ["θεοῦ," "Dios"]
+   ["παραστῆσαι" "magtanyag"]
+   ["τὰ" "ang"]
+   ["σώματα" "mga lawas"]
+   ["ὑμῶν" "ninyo"]
+   ["θυσίαν" "halad"]
+   ["ζῶσαν" "nabuhi"]
+   ["ἁγίαν" "balaan"]
+   ["τῷ" "sa"]
+   ["θεῷ" "Dios"]
+   ["εὐάρεστον," "kalugudngodon"]
+   ["τὴν" "ang"]
+   ["λογικὴν" "tinuod nga"]
+   ["λατρείαν" "pag-alagad"]
+   ["ὑμῶν·" "ninyo"]],
+  2
+  [["καὶ" "kag"]
+   ["μὴ" "indi"]
+   ["συνσχηματίζεσθε" "mga magpahisuno kamo"]
+   ["τῷ" "sa"]
+   ["αἰῶνι" "kalibutan"]
+   ["τούτῳ," "ina"]
+   ["ἀλλὰ" "kundhan"]
+   ["μεταμορφοῦσθε" "mga bag-o kamo sa pagbag-o"]
+   ["τῇ" "sa"]
+   ["ἀνακαινώσει" "pagbag-o"]
+   ["τοῦ" "sang"]
+   ["νοός," "hunahuna"]
+   ["εἰς" "agod"]
+   ["τὸ" "ang"]
+   ["δοκιμάζειν" "sulaygon"]
+   ["ὑμᾶς" "ninyo"]
+   ["τί" "ano"]
+   ["τὸ" "ang"]
+   ["θέλημα" "boot"]
+   ["τοῦ" "sang"]
+   ["θεοῦ," "Dios"]
+   ["τὸ" "ang"]
+   ["ἀγαθὸν" "maayo"]
+   ["καὶ" "kag"]
+   ["εὐάρεστον" "kalugudngodon"]
+   ["καὶ" "kag"]
+   ["τέλειον." "himpit"]],
+  3
+  [["λέγω" "nagasiling ako"]
+   ["γὰρ" "kay"]
+   ["διὰ" "tungod sa"]
+   ["τῆς" "sang"]
+   ["χάριτος" "grasya"]
+   ["τῆς" "sang"]
+   ["δοθείσης" "ginhatag"]
+   ["μοι" "sa akon"]
+   ["παντὶ" "sa tagsa"]
+   ["τῷ" "sa"]
+   ["ὄντι" "ara"]
+   ["ἐν" "sa"]
+   ["ὑμῖν" "among kamo"]
+   ["μὴ" "indi"]
+   ["ὑπερφρονεῖν" "magpalabi nga isip"]
+   ["παρ'" "labaw sa"]
+   ["ὃ" "ano"]
+   ["δεῖ" "kinahanglan"]
+   ["φρονεῖν," "isipon"]
+   ["ἀλλὰ" "kundhan"]
+   ["φρονεῖν" "isipon"]
+   ["εἰς" "agod"]
+   ["τὸ" "ang"]
+   ["σωφρονεῖν," "maghunahuna sing matinud-anon"]
+   ["ἑκάστῳ" "sa tagsa"]
+   ["ὡς" "suno"]
+   ["ὁ" "sa"]
+   ["θεὸς" "Dios"]
+   ["ἐμέρισεν" "nagbahin"]
+   ["μέτρον" "sukod"]
+   ["πίστεως." "sang pagtuo"]],
+  4
+  [["καθάπερ" "suno gid nga"]
+   ["γὰρ" "kay"]
+   ["ἐν" "sa"]
+   ["ἑνὶ" "isa"]
+   ["σώματι" "lawas"]
+   ["πολλὰ" "madamo"]
+   ["μέλη" "mga bahin"]
+   ["ἔχομεν," "mayroon kita"]
+   ["τὰ" "ang"]
+   ["δὲ" "apang"]
+   ["μέλη" "mga bahin"]
+   ["πάντα" "tanan"]
+   ["οὐ" "wala"]
+   ["τὴν" "ang"]
+   ["αὐτὴν" "maayo gid"]
+   ["ἔχει" "mayroon"]
+   ["πρᾶξιν," "buluhaton"]],
+  5
+  [["οὕτως" "suno man"]
+   ["οἱ" "ang"]
+   ["πολλοὶ" "madamo"]
+   ["ἓν" "isa"]
+   ["σῶμά" "lawas"]
+   ["ἐσμεν" "kita"]
+   ["ἐν" "sa"]
+   ["Χριστῷ," "Cristo"]
+   ["τὸ" "ang"]
+   ["δὲ" "apang"]
+   ["καθ'" "sun0"]
+   ["εἷς" "tagsa"]
+   ["ἀλλήλων" "sang isa kag isa"]
+   ["μέλη," "mga bahin"]],
+  6
+  [["ἔχοντες" "mayroon"]
+   ["δὲ" "apang"]
+   ["χαρίσματα" "mga kaloob"]
+   ["κατὰ" "suno sa"]
+   ["τὴν" "ang"]
+   ["χάριν" "grasya"]
+   ["τὴν" "ang"]
+   ["δοθεῖσαν" "ginhatag"]
+   ["ἡμῖν" "sa amon"]
+   ["διάφορα·" "man lahi-lahi"]
+   ["εἴτε" "kon"]
+   ["προφητείαν," "panalagna"]
+   ["κατὰ" "suno sa"]
+   ["τὴν" "ang"]
+   ["ἀναλογίαν" "kaangay"]
+   ["τῆς" "sang"]
+   ["πίστεως," "pagtuo"]],
+  7
+  [["εἴτε" "kon"]
+   ["διακονίαν," "pag-alagad"]
+   ["ἐν" "sa"]
+   ["τῇ" "ang"]
+   ["διακονίᾳ," "pag-alagad"]
+   ["εἴτε" "kon"]
+   ["ὁ" "ang"]
+   ["διδάσκων" "nagatudlo"]
+   ["ἐν" "sa"]
+   ["τῇ" "ang"]
+   ["διδασκαλίᾳ·" "pagtulon-an"]],
+  8
+  [["εἴτε" "ukon"]
+   ["ὁ" "ang"]
+   ["παρακαλῶν," "nagapalig-on"]
+   ["ἐν" "sa"]
+   ["τῇ" "ang"]
+   ["παρακλήσει·" "pagpalig-on"]
+   ["ὁ" "ang"]
+   ["μεταδιδοὺς" "nagapaambit"]
+   ["ἐν" "sa"]
+   ["ἁπλότητι," "kasinadlan sang buot"]
+   ["ὁ" "ang"]
+   ["προϊστάμενος" "nagapanguna"]
+   ["ἐν" "sa"]
+   ["σπουδῇ," "kalig-onon nga pagpaningkamot"]
+   ["ὁ" "ang"]
+   ["ἐλεῶν" "nagakaluluoy"]
+   ["ἐν" "sa"]
+   ["ἱλαρότητι." "kalipayan sang buot"]],
+  9
+  [["Ἡ" "ang"]
+   ["ἀγάπη" "gugma"]
+   ["ἀνυπόκριτος." "wala sing pagpanimon"]
+   ["ἀποστυγοῦντες" "gid nga nagaduwag"]
+   ["τὸ" "ang"]
+   ["πονηρόν," "kalaot"]
+   ["κολλώμενοι" "nagakabit"]
+   ["τῷ" "sa"]
+   ["ἀγαθῷ·" "maayo"]],
+  10
+  [["τῇ" "sa"]
+   ["φιλαδελφίᾳ" "gugma nga mangud"]
+   ["εἰς" "sa"]
+   ["ἀλλήλους" "isa kag isa"]
+   ["φιλόστοργοι," "palanggaon ninyo ang isa kag isa"]
+   ["τῇ" "sa"]
+   ["τιμῇ" "pagtahod"]
+   ["ἀλλήλους" "ang isa kag isa"]
+   ["προηγούμενοι," "mag-unang ipahalipot"]],
+  11
+  [["τῇ" "sa"]
+   ["σπουδῇ" "pagpaningkamot"]
+   ["μὴ" "indi"]
+   ["ὀκνηροί," "huluya"]
+   ["τῷ" "sa"]
+   ["πνεύματι" "espiritu"]
+   ["ζέοντες," "nagakilala"]
+   ["τῷ" "sa"]
+   ["κυρίῳ" "Ginoo"]
+   ["δουλεύοντες," "nagaalagad"]],
+  12
+  [["τῇ" "sa"]
+   ["ἐλπίδι" "paglaom"]
+   ["χαίροντες," "nagakalipay"]
+   ["τῇ" "sa"]
+   ["θλίψει" "kalisdanan"]
+   ["ὑπομένοντες," "nagapailob"]
+   ["τῇ" "sa"]
+   ["προσευχῇ" "pangamuyo"]
+   ["προσκαρτεροῦντες," "nagapadayon"]],
+  13
+  [["ταῖς" "sa"]
+   ["χρείαις" "mga panginahanglan"]
+   ["τῶν" "sang"]
+   ["ἁγίων" "mga balaan"]
+   ["κοινωνοῦντες," "nagaambit kamo"]
+   ["τὴν" "ang"]
+   ["φιλοξενίαν" "pagdawat sang bisita"]
+   ["διώκοντες." "pagpangitaon ninyo"]],
+  14
+  [["εὐλογεῖτε" "pagpakamaayo kamo"]
+   ["τοὺς" "sa"]
+   ["διώκοντας" "magaabot sa"]
+   ["ὑμᾶς," "inyo"]
+   ["εὐλογεῖτε" "pagbendisonan"]
+   ["καὶ" "kag"]
+   ["μὴ" "indi"]
+   ["καταρᾶσθε." "magtungâ kamo"]],
+  15
+  [["χαίρειν" "magkalipay"]
+   ["μετὰ" "kaupod"]
+   ["χαιρόντων," "sang mga nagakalipay"]
+   ["κλαίειν" "maghibi"]
+   ["μετὰ" "kaupod"]
+   ["κλαιόντων." "sang mga nagahibi"]],
+  16
+  [["τὸ" "ang"]
+   ["αὐτὸ" "pareho"]
+   ["εἰς" "sa"]
+   ["ἀλλήλους" "isa kag isa"]
+   ["φρονοῦντες," "maghunahuna"]
+   ["μὴ" "indi"]
+   ["τὰ" "ang"]
+   ["ὑψηλὰ" "mataas nga butang"]
+   ["φρονοῦντες" "maghunahuna"]
+   ["ἀλλὰ" "kundi"]
+   ["τοῖς" "sa"]
+   ["ταπεινοῖς" "magaubos nga butang"]
+   ["συναπαγόμενοι." "magdala kamo kaupod"]
+   ["μὴ" "indi"]
+   ["γίνεσθε" "magin"]
+   ["φρόνιμοι" "maadlaw-adlaw nga maalam"]
+   ["παρ'" "sa"]
+   ["ἑαυτοῖς." "inyo kaugalingon"]],
+  17
+  [["μηδενὶ" "sa wala sing isa"]
+   ["κακὸν" "kalaot"]
+   ["ἀντὶ" "baylo"]
+   ["κακοῦ" "sang kalaot"]
+   ["ἀποδιδόντες·" "ibalik ninyo"]
+   ["προνοούμενοι" "magalikaw kamo"]
+   ["καλὰ" "maayo"]
+   ["ἐνώπιον" "atubang"]
+   ["πάντων" "sang tanan"]
+   ["ἀνθρώπων·" "nga mga tawo"]],
+  18
+  [["εἰ" "kon"]
+   ["δυνατόν," "sarang"]
+   ["τὸ" "ang"]
+   ["ἐξ" "halin sa"]
+   ["ὑμῶν" "inyo"]
+   ["μετὰ" "kaupod"]
+   ["πάντων" "sang tanan"]
+   ["ἀνθρώπων" "nga mga tawo"]
+   ["εἰρηνεύοντες·" "magtinahuray kamo"]],
+  19
+  [["μὴ" "indi"]
+   ["ἑαυτοὺς" "inyo kaugalingon"]
+   ["ἐκδικοῦντες," "magbalos"]
+   ["ἀγαπητοί," "mga pinangga"]
+   ["ἀλλὰ" "kundi"]
+   ["δότε" "ihatag ninyo"]
+   ["τόπον" "lugar"]
+   ["τῇ" "sa"]
+   ["ὀργῇ," "kaakig"]
+   ["γέγραπται" "nasulat"]
+   ["γάρ," "kay"]
+   ["ἐμοὶ" "sa akon"]
+   ["ἐκδίκησις," "pagbalos"]
+   ["ἐγὼ" "ako"]
+   ["ἀνταποδώσω," "mangabubulos"]
+   ["λέγει" "nagasiling"]
+   ["κύριος." "Ginoo"]],
+  20
+  [["ἀλλὰ" "kundi"]
+   ["ἐὰν" "kon"]
+   ["πεινᾷ" "gutum siya"]
+   ["ὁ" "ang"]
+   ["ἐχθρός" "kaaway"]
+   ["σου," "mo"]
+   ["ψώμιζε" "pakaon mo"]
+   ["αὐτόν·" "siya"]
+   ["ἐὰν" "kon"]
+   ["διψᾷ," "uhaw siya"]
+   ["πότιζε" "pa-inum mo"]
+   ["αὐτόν·" "siya"]
+   ["τοῦτο" "kay ini"]
+   ["γὰρ" "kay"]
+   ["ποιῶν" "nga ginahimo ka"]
+   ["ἄνθρακας" "mga baga"]
+   ["πυρὸς" "sang kalayo"]
+   ["σωρεύσεις" "magapanipon ka"]
+   ["ἐπὶ" "sa"]
+   ["τὴν" "ang"]
+   ["κεφαλὴν" "ulu"]
+   ["αὐτοῦ." "niya"]],
+  21
+  [["μὴ" "indi"]
+   ["νικῶ" "pagpalig-on"]
+   ["ὑπὸ" "sang"]
+   ["τοῦ" "ang"]
+   ["κακοῦ," "kalaot"]
+   ["ἀλλὰ" "kundi"]
+   ["νίκα" "pag-angkon"]
+   ["ἐν" "sa"]
+   ["τῷ" "ang"]
+   ["ἀγαθῷ" "maayo"]
+   ["τὸ" "ang"]
+   ["κακόν." "kalaot"]]}}
